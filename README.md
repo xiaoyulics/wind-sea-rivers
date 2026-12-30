@@ -4,7 +4,7 @@
 
 ### 一本从小学减法讲到纳维–斯托克斯方程的高中地理书
 
-**[免费下载全书 ↓](https://github.com/xiaoyulics/wind-sea-rivers/raw/refs/heads/main/wind-sea-rivers.pdf)**　 ·　 **[先读铁路章](https://github.com/xiaoyulics/wind-sea-rivers/raw/refs/heads/main/rail-journey.pdf)**　 ·　 **[下载交互版](https://github.com/xiaoyulics/wind-sea-rivers/raw/refs/heads/main/index.html)**
+**[免费下载全书 ↓](https://github.com/xiaoyulics/wind-sea-rivers/raw/refs/heads/main/wind-sea-rivers.pdf)**　 ·　 **[先读铁路章](https://github.com/xiaoyulics/wind-sea-rivers/raw/refs/heads/main/rail-journey.pdf)**　 ·　 **[下载交互版](https://github.com/xiaoyulics/wind-sea-rivers/raw/refs/heads/main/reader.zip)**
 
 357 页　 /　 24 个中国案例　 /　 30 幅地图与配套剖面　 /　 24 项交互实验
 
@@ -14,7 +14,7 @@
 
 **第 8 页，第一道算式是 15 − 7。** 一片银杏叶漂过两根木桩。你第一次按下秒表，读数是 7 秒，第二次是 15 秒。它漂了 8 秒。
 
-**翻过 60 页，还是那片叶子。** 第 68 页的河道渐渐收窄。上游的测速仪整天报每秒 1 米。往下游走 100 米，第二台整天报每秒 2 米。两台仪器的读数都没变。
+**翻过 60 页，还是那片叶子。** 河道渐渐收窄。上游的测速仪整天报每秒 1 米。往下游走 100 米，第二台整天报每秒 2 米。两台仪器的读数都没变。
 
 ## 那片叶子怎么就加速了？
 
@@ -80,7 +80,7 @@ $$\frac{Du}{Dt}=\frac{\partial u}{\partial t}+u\frac{\partial u}{\partial x}$$
 
 **刚才那四分钟，你头顶的山有多厚？**
 
-[![图 28　沿东经 108.19° 从关中向汉中走。地图上的点与右侧的地表高程一一对应。](./qinling.gif)](https://github.com/xiaoyulics/wind-sea-rivers/raw/refs/heads/main/index.html)
+[![图 28　沿东经 108.19° 从关中向汉中走。地图上的点与右侧的地表高程一一对应。](./qinling.gif)](https://github.com/xiaoyulics/wind-sea-rivers/raw/refs/heads/main/reader.zip)
 
 沿黑线走，右侧画出的是地表的起伏。橙色虚线只连接途经城市。要算头顶的山有多厚，还得拿到隧道的位置和高程，把两条线对到同一个地方。
 
@@ -108,7 +108,7 @@ $$\frac{Du}{Dt}=\frac{\partial u}{\partial t}+u\frac{\partial u}{\partial x}$$
 | 文件 | 里面有什么 |
 | :--- | :--- |
 | [全书 PDF](https://github.com/xiaoyulics/wind-sea-rivers/raw/refs/heads/main/wind-sea-rivers.pdf) | 357 页，含可点击目录、数学索引、地图索引和参考资料。 |
-| [离线交互版](https://github.com/xiaoyulics/wind-sea-rivers/raw/refs/heads/main/index.html) | 下载 HTML 后用浏览器打开。拖动剖面滑尺、改变实验参数、导出自己的笔记。关闭或刷新前请先导出笔记。 |
+| [离线交互版](https://github.com/xiaoyulics/wind-sea-rivers/raw/refs/heads/main/reader.zip) | 解压后用浏览器打开 index.html。拖动剖面滑尺、改变实验参数、导出自己的笔记。关闭或刷新前请先导出笔记。 |
 | [可编辑书稿](https://github.com/xiaoyulics/wind-sea-rivers/raw/refs/heads/main/source.zip) | Markdown 正文、110 幅教学图、制图程序、排版与交互源码。解压后先看《使用说明》。 |
 | [地形采样表](./profiles.csv) | 16,837 个采样点。用距离和高程两列，就可以自己重画一条剖面。 |
 | [宣传海报](./poster.png)　·　[整套下载](https://github.com/xiaoyulics/wind-sea-rivers/archive/refs/heads/main.zip) | 海报适合竖屏分享。整包包含以上文件与[校验表](./SHA256SUMS)。 |
